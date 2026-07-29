@@ -7,7 +7,7 @@ This portfolio showcases my projects, technical skills, and learning journey in 
 ## 🌐 Live Portfolio
 
 **Portfolio Website:**
-https://karthikdasaram.github.io/
+ https://karthikdasaram.github.io/karthik-portfolio/
 
 ## 👨‍💻 About Me
 
